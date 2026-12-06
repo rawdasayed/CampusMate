@@ -1,0 +1,30 @@
+@import "tailwindcss";
+@import "leaflet/dist/leaflet.css";
+
+html,
+body,
+#root {
+  height: 100%;
+  margin: 0;
+}
+
+/* Keep the map canvas readable even when OpenStreetMap tiles fail to load */
+.leaflet-container {
+  width: 100%;
+  height: 100%;
+  background-color: #eef2f7;
+  font-family: inherit;
+}
+
+/* Remove default white box styling on custom DivIcon SVG pins */
+.campusmate-marker-icon {
+  background: transparent;
+  border: none;
+}
+
+/* Visible keyboard focus ring for custom DivIcon markers */
+.campusmate-marker-icon:focus-visible {
+  outline: 3px solid #4f46e5;
+  outline-offset: 2px;
+  border-radius: 9999px;
+}
